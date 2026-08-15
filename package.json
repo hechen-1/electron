@@ -1,0 +1,16 @@
+{
+  "name": "freezing-tail-describe-uxsyc",
+  "productName": "freezing-tail-describe-uxsyc",
+  "description": "My Electron application description",
+  "keywords": [],
+  "main": "./main.js",
+  "version": "1.0.0",
+  "author": "heche",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "electron": "37.2.5"
+  }
+}

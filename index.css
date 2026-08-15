@@ -1,0 +1,20 @@
+body{
+    background-color: #e4e3e3;
+    margin: 0px;
+    padding: 0px;
+}
+.continer-box{
+    background-color: white;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    height:100%
+}
+.ul-box{
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+.ul-box>li{
+    background-color: rgba(75, 165, 238, 0.924);
+}
